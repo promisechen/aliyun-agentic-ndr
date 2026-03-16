@@ -1,0 +1,13 @@
+{
+  "name": "aliyun-agentic-ndr",
+  "version": "1.2.0",
+  "description": "阿里云 Agentic NDR（网络检测与响应）技能，支持 SLS 日志查询、资产风险识别、PCAP 报文留存下载、本地报文抓包+进程关联+tshark DPI 分析（HTTP/TLS SNI/JA3 指纹/证书提取），输出 by_process/by_host/by_sni/by_ja3 多维度聪合 JSON",
+  "main": "scripts/dpi_simple.py",
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "test": "pytest tests/"
+  },
+  "keywords": ["aliyun", "ndr", "sls", "security", "network", "detection", "dpi", "tshark", "pcap", "ja3", "tls", "openclaw", "skill"],
+  "author": "Qoder; PromiseChen ;SincereXIA",
+  "license": "MIT"
+}
