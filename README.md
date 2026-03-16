@@ -1,4 +1,5 @@
 # 阿里云 NDR Skill for OpenClaw
+# 重要声明：本skill纯属个人爱好，利用业余时间实现了一些能力，避免出现问题，不建议用于生产
 
 阿里云 NDR（网络检测与响应）Skill，基于 OpenClaw 框架，提供从阿里云 SLS 查询 NDR 日志数据、调用 NDR OpenAPI 查询资产风险和 PCAP 报文留存的能力，并提供本地 DPI 分析工具（抓包 + 进程关联 + tshark 深度包检测）。
 
